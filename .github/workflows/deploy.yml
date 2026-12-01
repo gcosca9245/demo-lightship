@@ -17,6 +17,8 @@ jobs:
           cat deploy/part.* | base64 -d > site.tgz
           mkdir -p public_site && tar xzf site.tgz -C public_site
           touch public_site/.nojekyll
+          # Do not drop the file used to enable Pages; rewrite only if missing.
+          if [ ! -f public_site/pages-trigger.txt ]; then printf 'pages' > public_site/pages-trigger.txt; fi
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:
