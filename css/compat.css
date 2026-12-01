@@ -1,0 +1,129 @@
+/* Older Chromium / Tesla browser fallbacks. Unknown properties are ignored;
+   these rules keep layout working when aspect-ratio, flex gap, min(),
+   backdrop-filter or <dialog> are missing. */
+
+.cta-card.has-sub .label { bottom: 44px; }
+
+@supports not (aspect-ratio: 16 / 10) {
+  .hero-thumb,
+  .menu-watch,
+  .article-card .thumb,
+  .footer-card,
+  .video-frame {
+    height: 0;
+    padding-bottom: 56.25%;
+  }
+  .video-frame video,
+  .video-frame img {
+    height: 100%;
+  }
+  .hero-thumb,
+  .menu-watch { padding-bottom: 62.5%; }
+  .article-card .thumb { padding-bottom: 75%; }
+  .footer-card { padding-bottom: 133%; }
+  /* padding lives on the frame, not the video */
+  .hero-thumb img,
+  .hero-thumb picture,
+  .hero-thumb picture img,
+  .menu-watch img,
+  .article-card .thumb img,
+  .article-card .thumb picture,
+  .article-card .thumb picture img,
+  .footer-card img,
+  .footer-card picture,
+  .footer-card picture img {
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+  }
+}
+
+/* Flex gap is Chrome 84+. Tesla MCU2 and older builds may be below that. */
+.loader-inner > * + * { margin-top: 24px; }
+.menu-btn > * + * { margin-left: 10px; }
+.brand-stars svg + svg { margin-left: 28px; }
+.site-header.is-light .brand-stars svg + svg { margin-left: 22px; }
+.hero-copy > * + * { margin-top: 0; }
+.journal-head h2 + * { margin-left: 16px; }
+.journal-track .article-card + .article-card { margin-left: 16px; }
+.form-actions > * + * { margin-left: 12px; }
+.giant-stars svg + svg { margin-left: 28vw; }
+.menu-nav a + a { margin-top: 4px; }
+.footer-card .tiny-stars svg + svg { margin-left: 6px; }
+
+/* min() Chrome 79+ */
+.footer-card { width: 220px; }
+.hero-thumb { width: 260px; max-width: 28vw; }
+.mark-frame { width: 42%; max-width: 420px; height: auto; }
+.mark-frame { width: min(46vw, 420px); height: min(46vw, 420px); }
+.footer-card { width: min(240px, 28vw); }
+.hero-thumb { width: min(280px, 28vw); }
+
+/* Fallback only when the UA has no <dialog> / showModal (Tesla).
+   Do not set display on dialog globally — that kicks showModal out of
+   the top layer and hides the film behind an invisible stack. */
+html.is-limited dialog {
+  display: none;
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10000;
+  background: rgba(10, 10, 10, 0.55);
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+html.is-limited dialog[open],
+html.is-limited dialog.is-open,
+dialog.is-open {
+  display: block;
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 10000;
+}
+.menu-bg {
+  background-color: #1a1a18;
+}
+html.dialog-open {
+  overflow: hidden;
+}
+
+/* No GPU blur on limited browsers */
+html.is-limited .header-bar,
+html.is-limited .footer-card .pill {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background: #f3f2f0;
+}
+html.is-limited .footer-card .pill {
+  background: rgba(20, 20, 20, 0.72);
+}
+html.is-limited .mark-scene,
+html.is-limited .film {
+  height: auto;
+}
+html.is-limited .mark-sticky,
+html.is-limited .film-sticky {
+  position: relative;
+  height: auto;
+  min-height: 70vh;
+}
+html.is-limited .mark-frame {
+  width: 70%;
+  max-width: 480px;
+  height: 70vw;
+  max-height: 480px;
+}
+html.is-limited .film-frame {
+  position: relative;
+  opacity: 1;
+  height: 80vh;
+}
+html.is-limited .film-caption p { opacity: 1; }
+html.is-limited .loader { display: none; }
+
+html:not(.is-limited) .site-header.is-light .header-bar {
+  background: rgba(243, 242, 240, 0.97);
+}

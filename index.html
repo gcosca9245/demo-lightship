@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="de" class="is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lichtung — Ausflug ohne Auspuff.</title>
+  <meta name="description" content="Die Ferne ist ein elektrischer Reiseanhänger mit eigenem Strom. Der Motor bleibt in der Stadt. Eine fiktive Marke, eine Designstudie.">
+  <meta name="theme-color" content="#f3f2f0">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/img/hero-road-1080.webp" imagesrcset="assets/img/hero-road-800.webp 800w, assets/img/hero-road-1080.webp 1080w" imagesizes="100vw" media="(max-width: 800px)">
+  <link rel="preload" as="image" type="image/webp" href="assets/img/hero-thumb-1080.webp" media="(max-width: 800px)">
+  <link rel="preload" as="image" type="image/webp" href="assets/img/topdown-studio-1080.webp" media="(max-width: 800px)">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/compat.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Lichtung",
+    "description": "Fiktive Marke. Elektrischer Reiseanhänger Ferne. Designstudie.",
+    "url": "https://gcosca9245.github.io/demo-lightship/"
+  }
+  </script>
+</head>
+<body class="touch-root">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Seite wird geladen">
+    <div class="loader-wipe" id="loader-wipe" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/hero-road-800.webp 800w, assets/img/hero-road-1080.webp 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/hero-road-800.avif 800w, assets/img/hero-road-1080.avif 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/hero-road-800.webp 800w, assets/img/hero-road-1080.webp 1080w" sizes="100vw">
+              <img src="assets/img/hero-road-1080.jpg" srcset="assets/img/hero-road-800.jpg 800w, assets/img/hero-road-1080.jpg 1080w, assets/img/hero-road.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="" decoding="async">
+            </picture>
+    </div>
+    <div class="loader-stage">
+      <div class="loader-lockup">
+        <div class="loader-count" id="loader-count" aria-hidden="true">
+          <span class="reel-window"><span class="reel" data-reel="0"><span>0</span><span>1</span></span></span>
+          <span class="reel-window"><span class="reel" data-reel="1"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span>
+          <span class="reel-window"><span class="reel" data-reel="2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span>
+        </div>
+        <div class="loader-progress">
+          <div class="loader-bar" aria-hidden="true"><i id="loader-bar"></i></div>
+        </div>
+        <p class="loader-kicker">Ferne</p>
+      </div>
+    </div>
+  </div>
+
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <defs>
+      <clipPath id="lichtung-star" clipPathUnits="objectBoundingBox">
+        <path d="M0.5 0.02 C0.53 0.25 0.75 0.3 0.98 0.5 C0.75 0.53 0.53 0.75 0.5 0.98 C0.47 0.75 0.25 0.53 0.02 0.5 C0.25 0.3 0.47 0.25 0.5 0.02 Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="header">
+    <div class="header-bar" aria-hidden="true"></div>
+    <button class="menu-btn" type="button" data-open="menu" aria-haspopup="dialog" aria-controls="menu">
+      <span class="burger" aria-hidden="true"><i></i></span>
+      <span class="label">Menü</span>
+    </button>
+    <a class="brand" href="#top" data-home>
+      <span class="brand-stars" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 1.2c1.7 14.6 15.8 18.2 31 30.8C47.8 33.8 33.7 47.8 32 62.8 30.3 48.2 16.2 33.8 1 32 16.2 19.4 30.3 15.8 32 1.2Z"/></svg>
+        <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 1.2c1.7 14.6 15.8 18.2 31 30.8C47.8 33.8 33.7 47.8 32 62.8 30.3 48.2 16.2 33.8 1 32 16.2 19.4 30.3 15.8 32 1.2Z"/></svg>
+      </span>
+      <span class="brand-word">Lichtung</span>
+    </a>
+    <button class="reserve-btn" type="button" data-open="reserve"><span class="full">Die Ferne reservieren</span><span class="short">Reservieren</span></button>
+  </header>
+
+  <div class="home-view" id="top">
+    <main id="inhalt">
+      <section class="hero" data-hero>
+        <div class="hero-media">
+                    <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/hero-road-800.webp 800w, assets/img/hero-road-1080.webp 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/hero-road-800.avif 800w, assets/img/hero-road-1080.avif 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/hero-road-800.webp 800w, assets/img/hero-road-1080.webp 1080w" sizes="100vw">
+              <img src="assets/img/hero-road-1080.jpg" srcset="assets/img/hero-road-800.jpg 800w, assets/img/hero-road-1080.jpg 1080w, assets/img/hero-road.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="Ein olivgrüner Pickup zieht den sandfarbenen Reiseanhänger Ferne über einen Feldweg in den Hügeln, spätes Abendlicht." decoding="async" fetchpriority="high">
+            </picture>
+          <div class="hero-grad"></div>
+        </div>
+        <div class="hero-copy">
+          <h1>Ausflug ohne Auspuff.</h1>
+          <button class="hero-thumb" type="button" data-open="film" aria-label="Film ansehen: Die Ferne unterwegs">
+                        <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/hero-thumb-800.webp 800w, assets/img/hero-thumb-1080.webp 1080w" sizes="min(280px, 28vw)">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/hero-thumb-800.avif 800w, assets/img/hero-thumb-1080.avif 1080w" sizes="min(280px, 28vw)">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/hero-thumb-800.webp 800w, assets/img/hero-thumb-1080.webp 1080w" sizes="min(280px, 28vw)">
+              <img src="assets/img/hero-thumb-1080.jpg" srcset="assets/img/hero-thumb-800.jpg 800w, assets/img/hero-thumb-1080.jpg 1080w, assets/img/hero-thumb.jpg 1920w" sizes="min(280px, 28vw)" width="1920" height="1080" alt="" decoding="async">
+            </picture>
+            <span class="play" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><path fill="currentColor" d="M3 2.2v11.6L14 8 3 2.2Z"/></svg>
+            </span>
+          </button>
+        </div>
+        <div class="hero-meta">
+          <button class="scroll-arrow" type="button" data-scroll="#manifest" aria-label="Weiter scrollen">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg>
+          </button>
+          <span class="scroll-hint">Weiter scrollen</span>
+          <span></span>
+        </div>
+      </section>
+
+      <section class="manifest" id="manifest">
+        <p>Wer raus will, soll nicht erst laut werden. Die Ferne fährt mit eigenem Strom. Euer Auto behält seine Reichweite. Nachts bleibt es still. Und wo ihr haltet, wird eine Lichtung.</p>
+      </section>
+
+      <section class="mark-scene" id="mark" aria-label="Unterwegs">
+        <div class="mark-sticky">
+          <div class="mark-frame" data-mark-frame>
+            <div class="mark-clip">
+                            <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/hero-thumb-800.webp 800w, assets/img/hero-thumb-1080.webp 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/hero-thumb-800.avif 800w, assets/img/hero-thumb-1080.avif 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/hero-thumb-800.webp 800w, assets/img/hero-thumb-1080.webp 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <img data-mark-img="0" class="is-on" src="assets/img/hero-thumb-1080.jpg" srcset="assets/img/hero-thumb-800.jpg 800w, assets/img/hero-thumb-1080.jpg 1080w, assets/img/hero-thumb.jpg 1920w" sizes="(max-width: 700px) 80vw, 420px" width="1920" height="1080" alt="Die Ferne auf einem gewundenen Feldweg zwischen Eichenhügeln." decoding="async">
+            </picture>
+                            <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/sunset-camp-800.webp 800w, assets/img/sunset-camp-1080.webp 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/sunset-camp-800.avif 800w, assets/img/sunset-camp-1080.avif 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/sunset-camp-800.webp 800w, assets/img/sunset-camp-1080.webp 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <img data-mark-img="1" src="assets/img/sunset-camp-1080.jpg" srcset="assets/img/sunset-camp-800.jpg 800w, assets/img/sunset-camp-1080.jpg 1080w, assets/img/sunset-camp.jpg 1920w" sizes="(max-width: 700px) 80vw, 420px" width="1920" height="1080" alt="Die Ferne bei Sonnenuntergang, die Klappen offen, Licht im Inneren." decoding="async">
+            </picture>
+                            <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/mask-table-800.webp 800w, assets/img/mask-table-1080.webp 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/mask-table-800.avif 800w, assets/img/mask-table-1080.avif 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/mask-table-800.webp 800w, assets/img/mask-table-1080.webp 1080w" sizes="(max-width: 700px) 80vw, 420px">
+              <img data-mark-img="2" src="assets/img/mask-table-1080.jpg" srcset="assets/img/mask-table-800.jpg 800w, assets/img/mask-table-1080.jpg 1080w, assets/img/mask-table.jpg 1920w" sizes="(max-width: 700px) 80vw, 420px" width="1920" height="1080" alt="Abendessen draußen: Brot, eine Schale, eine Flasche, Hände am Tisch." decoding="async">
+            </picture>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro" id="intro">
+        <h2>Wir stellen vor: die aero-elektrische Ferne.</h2>
+      </section>
+
+      <section class="film" id="film-tour" aria-label="Die Ferne im Detail">
+        <div class="film-sticky">
+          <div class="film-stage">
+          <figure class="film-frame studio is-on" data-film="0">
+                        <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/topdown-studio-800.webp 800w, assets/img/topdown-studio-1080.webp 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/topdown-studio-800.avif 800w, assets/img/topdown-studio-1080.avif 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/topdown-studio-800.webp 800w, assets/img/topdown-studio-1080.webp 1080w" sizes="100vw">
+              <img src="assets/img/topdown-studio-1080.jpg" srcset="assets/img/topdown-studio-800.jpg 800w, assets/img/topdown-studio-1080.jpg 1080w, assets/img/topdown-studio.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="Draufsicht der Ferne im Studio: acht Solarmodule auf dem Dach, Deichsel rechts." decoding="async">
+            </picture>
+          </figure>
+          <figure class="film-frame" data-film="1">
+                        <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/topdown-dirt-800.webp 800w, assets/img/topdown-dirt-1080.webp 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/topdown-dirt-800.avif 800w, assets/img/topdown-dirt-1080.avif 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/topdown-dirt-800.webp 800w, assets/img/topdown-dirt-1080.webp 1080w" sizes="100vw">
+              <img src="assets/img/topdown-dirt-1080.jpg" srcset="assets/img/topdown-dirt-800.jpg 800w, assets/img/topdown-dirt-1080.jpg 1080w, assets/img/topdown-dirt.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="Dieselbe Draufsicht, diesmal auf festgefahrenem Boden zwischen trockenem Gras." decoding="async">
+            </picture>
+            <div class="film-caption"><p data-cap>Oben Sonne. Unten Stille.</p></div>
+          </figure>
+          <figure class="film-frame" data-film="2">
+                        <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/side-camp-800.webp 800w, assets/img/side-camp-1080.webp 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/side-camp-800.avif 800w, assets/img/side-camp-1080.avif 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/side-camp-800.webp 800w, assets/img/side-camp-1080.webp 1080w" sizes="100vw">
+              <img src="assets/img/side-camp-1080.jpg" srcset="assets/img/side-camp-800.jpg 800w, assets/img/side-camp-1080.jpg 1080w, assets/img/side-camp.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="Die Ferne im Camp-Modus: seitliche Klappen offen, Eichenhügel im Abendlicht." decoding="async">
+            </picture>
+            <div class="film-caption"><p data-cap>Ein Knopf. Aus der Straße wird ein Ort.</p></div>
+          </figure>
+          <figure class="film-frame" data-film="3">
+                        <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/window-800.webp 800w, assets/img/window-1080.webp 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/window-800.avif 800w, assets/img/window-1080.avif 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/window-800.webp 800w, assets/img/window-1080.webp 1080w" sizes="100vw">
+              <img src="assets/img/window-1080.jpg" srcset="assets/img/window-800.jpg 800w, assets/img/window-1080.jpg 1080w, assets/img/window.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="Blick durch das geöffnete Küchenfenster der Ferne auf Hügel im Sonnenuntergang." decoding="async">
+            </picture>
+            <div class="film-caption"><p data-cap>Hell, und sonst nichts.</p></div>
+          </figure>
+          <figure class="film-frame" data-film="4">
+                        <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/interior-800.webp 800w, assets/img/interior-1080.webp 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/interior-800.avif 800w, assets/img/interior-1080.avif 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/interior-800.webp 800w, assets/img/interior-1080.webp 1080w" sizes="100vw">
+              <img src="assets/img/interior-1080.jpg" srcset="assets/img/interior-800.jpg 800w, assets/img/interior-1080.jpg 1080w, assets/img/interior.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="Innenraum: runde Sitzbank in Terrakotta, Eichentisch, Panoramafenster, Oberlicht." decoding="async">
+            </picture>
+            <div class="film-caption"><p data-cap>Der Ausblick hört nicht auf.</p></div>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-pair" id="cta">
+        <a class="cta-card" href="#ferne" data-view="ferne">
+                    <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/interior-800.webp 800w, assets/img/interior-1080.webp 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/interior-800.avif 800w, assets/img/interior-1080.avif 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/interior-800.webp 800w, assets/img/interior-1080.webp 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <img src="assets/img/interior-1080.jpg" srcset="assets/img/interior-800.jpg 800w, assets/img/interior-1080.jpg 1080w, assets/img/interior.jpg 1920w" sizes="(max-width: 800px) 100vw, 50vw" width="1920" height="1080" alt="" decoding="async" loading="lazy">
+            </picture>
+          <span class="label">Die Ferne ansehen</span>
+        </a>
+        <button class="cta-card has-sub" type="button" data-open="reserve">
+                    <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/cta-reserve-800.webp 800w, assets/img/cta-reserve-1080.webp 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/cta-reserve-800.avif 800w, assets/img/cta-reserve-1080.avif 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/cta-reserve-800.webp 800w, assets/img/cta-reserve-1080.webp 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <img src="assets/img/cta-reserve-1080.jpg" srcset="assets/img/cta-reserve-800.jpg 800w, assets/img/cta-reserve-1080.jpg 1080w, assets/img/cta-reserve.jpg 1920w" sizes="(max-width: 800px) 100vw, 50vw" width="1920" height="1080" alt="" decoding="async" loading="lazy">
+            </picture>
+          <span class="label">Die Ferne reservieren</span>
+          <span class="sub">Bevor sie jemand anders mitnimmt.</span>
+        </button>
+      </section>
+
+      <section class="company" id="unternehmen">
+        <div class="company-copy">
+          <p class="eyebrow">Unternehmen</p>
+          <h2>Wir bauen für Leute, die stehen bleiben können.</h2>
+          <p>Ob drei Tage im Spessart oder drei Wochen an der Küste: Die Ferne soll dorthin mit, wo der Stromkasten aufhört. Konstruiert in Berlin. Gebaut in Brandenburg.</p>
+          <button class="pill" type="button" data-open="about">Über uns</button>
+        </div>
+        <div class="company-photo">
+                    <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/company-walk-800.webp 800w, assets/img/company-walk-1080.webp 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/company-walk-800.avif 800w, assets/img/company-walk-1080.avif 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/company-walk-800.webp 800w, assets/img/company-walk-1080.webp 1080w" sizes="(max-width: 800px) 100vw, 50vw">
+              <img src="assets/img/company-walk-1080.jpg" srcset="assets/img/company-walk-800.jpg 800w, assets/img/company-walk-1080.jpg 1080w, assets/img/company-walk.jpg 1920w" sizes="(max-width: 800px) 100vw, 50vw" width="1920" height="1080" alt="Eine Familie geht unter alten Eichen an der sandfarbenen Ferne vorbei." decoding="async" loading="lazy">
+            </picture>
+        </div>
+      </section>
+
+      <section class="journal" id="journal">
+        <div class="journal-head">
+          <h2>Journal</h2>
+          <a class="pill" href="#journal">Alle Artikel</a>
+        </div>
+        <div class="journal-track">
+          <a class="article-card" href="#artikel-1" data-open-article="1">
+            <div class="thumb">
+                            <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/hero-thumb-800.webp 800w, assets/img/hero-thumb-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/hero-thumb-800.avif 800w, assets/img/hero-thumb-1080.avif 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/hero-thumb-800.webp 800w, assets/img/hero-thumb-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <img src="assets/img/hero-thumb-1080.jpg" srcset="assets/img/hero-thumb-800.jpg 800w, assets/img/hero-thumb-1080.jpg 1080w, assets/img/hero-thumb.jpg 1920w" sizes="(max-width: 800px) 50vw, 22vw" width="1920" height="1080" alt="" decoding="async">
+            </picture>
+            </div>
+            <time datetime="2026-03-08">08.03.2026</time>
+            <h3>Warum der Generator im Museum steht</h3>
+          </a>
+          <a class="article-card" href="#artikel-2" data-open-article="2">
+            <div class="thumb">
+                            <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/journal-canyon-800.webp 800w, assets/img/journal-canyon-1080.webp 1080w" sizes="min(280px, 28vw)">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/journal-canyon-800.avif 800w, assets/img/journal-canyon-1080.avif 1080w" sizes="min(280px, 28vw)">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/journal-canyon-800.webp 800w, assets/img/journal-canyon-1080.webp 1080w" sizes="min(280px, 28vw)">
+              <img src="assets/img/journal-canyon-1080.jpg" srcset="assets/img/journal-canyon-800.jpg 800w, assets/img/journal-canyon-1080.jpg 1080w, assets/img/journal-canyon.jpg 1600w" sizes="min(280px, 28vw)" width="1600" height="1200" alt="" decoding="async" loading="lazy">
+            </picture>
+            </div>
+            <time datetime="2026-02-01">01.02.2026</time>
+            <h3>Was ein Anhänger mit eigenem Akku ändert</h3>
+          </a>
+          <a class="article-card" href="#artikel-3" data-open-article="3">
+            <div class="thumb">
+                            <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/journal-lake-800.webp 800w, assets/img/journal-lake-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/journal-lake-800.avif 800w, assets/img/journal-lake-1080.avif 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/journal-lake-800.webp 800w, assets/img/journal-lake-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <img src="assets/img/journal-lake-1080.jpg" srcset="assets/img/journal-lake-800.jpg 800w, assets/img/journal-lake-1080.jpg 1080w, assets/img/journal-lake.jpg 1600w" sizes="(max-width: 800px) 50vw, 22vw" width="1600" height="1200" alt="" decoding="async" loading="lazy">
+            </picture>
+            </div>
+            <time datetime="2025-11-30">30.11.2025</time>
+            <h3>Eine Woche ohne Steckdose, mit Kaffeemaschine</h3>
+          </a>
+          <a class="article-card" href="#artikel-4" data-open-article="4">
+            <div class="thumb">
+                            <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/journal-forest-800.webp 800w, assets/img/journal-forest-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/journal-forest-800.avif 800w, assets/img/journal-forest-1080.avif 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/journal-forest-800.webp 800w, assets/img/journal-forest-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 22vw">
+              <img src="assets/img/journal-forest-1080.jpg" srcset="assets/img/journal-forest-800.jpg 800w, assets/img/journal-forest-1080.jpg 1080w, assets/img/journal-forest.jpg 1600w" sizes="(max-width: 800px) 50vw, 22vw" width="1600" height="1200" alt="" decoding="async" loading="lazy">
+            </picture>
+            </div>
+            <time datetime="2025-10-26">26.10.2025</time>
+            <h3>Die erste Fahrt nach Usedom</h3>
+          </a>
+        </div>
+      </section>
+
+      <div class="giant" aria-hidden="true">
+        <div class="giant-stars">
+          <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 1.2c1.7 14.6 15.8 18.2 31 30.8C47.8 33.8 33.7 47.8 32 62.8 30.3 48.2 16.2 33.8 1 32 16.2 19.4 30.3 15.8 32 1.2Z"/></svg>
+          <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 1.2c1.7 14.6 15.8 18.2 31 30.8C47.8 33.8 33.7 47.8 32 62.8 30.3 48.2 16.2 33.8 1 32 16.2 19.4 30.3 15.8 32 1.2Z"/></svg>
+        </div>
+        <p class="giant-word">Lichtung</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-cols">
+          <div>
+            <p>Lichtung © 2026</p>
+            <ul>
+              <li><a href="#ferne" data-view="ferne">Die Ferne</a></li>
+              <li><a href="#unternehmen">Unternehmen</a></li>
+              <li><a href="#journal">Journal</a></li>
+              <li><a href="#werk" data-open="about">Werk</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="foot-label">&nbsp;</p>
+            <ul>
+              <li><a href="#presse" data-open="about">Presse</a></li>
+              <li><a href="#datenschutz" data-open="legal">Datenschutz</a></li>
+              <li><a href="#agb" data-open="legal">Nutzungsbedingungen</a></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <p class="foot-label">Folgen</p>
+          <ul class="social">
+            <li><a href="#" aria-disabled="true">Instagram</a></li>
+            <li><a href="#" aria-disabled="true">Facebook</a></li>
+            <li><a href="#" aria-disabled="true">LinkedIn</a></li>
+          </ul>
+          <form class="newsletter" id="news" novalidate>
+            <p class="foot-label">Newsletter</p>
+            <div class="news-form">
+              <label class="visually-hidden" for="news-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">E-Mail-Adresse</label>
+              <input id="news-email" name="email" type="email" autocomplete="email" placeholder="E-Mail-Adresse…" required>
+              <button type="submit">Eintragen</button>
+            </div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <a class="footer-card" href="#reservieren" data-open="reserve">
+                    <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/side-camp-800.webp 800w, assets/img/side-camp-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 20vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/side-camp-800.avif 800w, assets/img/side-camp-1080.avif 1080w" sizes="(max-width: 800px) 50vw, 20vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/side-camp-800.webp 800w, assets/img/side-camp-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 20vw">
+              <img src="assets/img/side-camp-1080.jpg" srcset="assets/img/side-camp-800.jpg 800w, assets/img/side-camp-1080.jpg 1080w, assets/img/side-camp.jpg 1920w" sizes="(max-width: 800px) 50vw, 20vw" width="1920" height="1080" alt="" decoding="async" loading="lazy">
+            </picture>
+          <span class="tag">Ferne</span>
+          <span class="tiny-stars" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 1.2c1.7 14.6 15.8 18.2 31 30.8C47.8 33.8 33.7 47.8 32 62.8 30.3 48.2 16.2 33.8 1 32 16.2 19.4 30.3 15.8 32 1.2Z"/></svg>
+            <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 1.2c1.7 14.6 15.8 18.2 31 30.8C47.8 33.8 33.7 47.8 32 62.8 30.3 48.2 16.2 33.8 1 32 16.2 19.4 30.3 15.8 32 1.2Z"/></svg>
+          </span>
+          <span class="pill">Reservieren</span>
+        </a>
+      </div>
+      <p class="legal-note">Lichtung ist eine fiktive Marke. Diese Seite ist eine Designstudie und nimmt keine Bestellungen entgegen. Kontakt nur über hallo@lichtung.example.</p>
+    </footer>
+  </div>
+
+  <section class="product-view" id="ferne" aria-label="Die Ferne">
+    <div class="product-hero">
+      <h1 class="product-type">Ferne</h1>
+      <div class="product-shot">
+                <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/hero-road-800.webp 800w, assets/img/hero-road-1080.webp 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/hero-road-800.avif 800w, assets/img/hero-road-1080.avif 1080w" sizes="100vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/hero-road-800.webp 800w, assets/img/hero-road-1080.webp 1080w" sizes="100vw">
+              <img src="assets/img/hero-road-1080.jpg" srcset="assets/img/hero-road-800.jpg 800w, assets/img/hero-road-1080.jpg 1080w, assets/img/hero-road.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="Die Ferne wird über einen Feldweg in den Hügeln gezogen." decoding="async">
+            </picture>
+      </div>
+    </div>
+    <div class="product-body">
+      <div>
+        <h2>Der Anhänger, der den Motor zu Hause lässt.</h2>
+        <p>Kein Generator. Kein Kabel zum Nachbarn. Ein eigener Akku, Solar auf dem Dach, und so viel Ruhe, dass man nachts die Eulen hört. Die Angaben unten gehören zum Konzept – nicht zu einem bestellbaren Fahrzeug.</p>
+        <button class="pill" type="button" data-open="reserve" style="margin-top:24px">Reservieren, ohne zu bezahlen</button>
+      </div>
+      <ul class="specs">
+        <li><span>Akku</span><span>72 kWh</span></li>
+        <li><span>Solar</span><span>1,6 kW, fest verbaut</span></li>
+        <li><span>Schlafplätze</span><span>4</span></li>
+        <li><span>Camp / Straße</span><span>Ein Schalter</span></li>
+        <li><span>Konstruktion</span><span>Berlin</span></li>
+        <li><span>Fertigung</span><span>Brandenburg</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <dialog class="menu-dialog" id="menu" aria-labelledby="menu-title">
+    <div class="menu-bg" style="background-image:url('assets/img/menu-bg-1080.jpg')"></div>
+    <div class="menu-sheet">
+      <div class="menu-top">
+        <button class="menu-btn close-btn" type="button" data-close>
+          <span class="burger" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </span>
+          <span>Schließen</span>
+        </button>
+        <a class="brand" href="#top" data-close data-home>
+          <span class="brand-stars" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 1.2c1.7 14.6 15.8 18.2 31 30.8C47.8 33.8 33.7 47.8 32 62.8 30.3 48.2 16.2 33.8 1 32 16.2 19.4 30.3 15.8 32 1.2Z"/></svg>
+            <svg viewBox="0 0 64 64"><path fill="currentColor" d="M32 1.2c1.7 14.6 15.8 18.2 31 30.8C47.8 33.8 33.7 47.8 32 62.8 30.3 48.2 16.2 33.8 1 32 16.2 19.4 30.3 15.8 32 1.2Z"/></svg>
+          </span>
+          <span class="brand-word" id="menu-title">Lichtung</span>
+        </a>
+        <span></span>
+      </div>
+      <nav class="menu-side" aria-label="Nebenmenü">
+        <ul>
+          <li><a href="#presse" data-open="about" data-close>Presse</a></li>
+          <li><a href="#datenschutz" data-open="legal" data-close>Datenschutz</a></li>
+          <li><a href="#agb" data-open="legal" data-close>Nutzungsbedingungen</a></li>
+        </ul>
+        <ul>
+          <li><a href="#" aria-disabled="true">Instagram</a></li>
+          <li><a href="#" aria-disabled="true">Facebook</a></li>
+          <li><a href="#" aria-disabled="true">LinkedIn</a></li>
+        </ul>
+      </nav>
+      <nav class="menu-nav" aria-label="Hauptmenü">
+        <a href="#ferne" data-view="ferne" data-close>Die Ferne</a>
+        <a href="#unternehmen" data-close>Unternehmen</a>
+        <a href="#journal" data-close>Journal</a>
+        <a href="#werk" data-open="about" data-close>Werk</a>
+      </nav>
+      <div class="menu-product">
+        <a class="footer-card" href="#reservieren" data-open="reserve" data-close>
+                    <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/topdown-studio-800.webp 800w, assets/img/topdown-studio-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 20vw">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/topdown-studio-800.avif 800w, assets/img/topdown-studio-1080.avif 1080w" sizes="(max-width: 800px) 50vw, 20vw">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/topdown-studio-800.webp 800w, assets/img/topdown-studio-1080.webp 1080w" sizes="(max-width: 800px) 50vw, 20vw">
+              <img src="assets/img/topdown-studio-1080.jpg" srcset="assets/img/topdown-studio-800.jpg 800w, assets/img/topdown-studio-1080.jpg 1080w, assets/img/topdown-studio.jpg 1920w" sizes="(max-width: 800px) 50vw, 20vw" width="1920" height="1080" alt="" decoding="async" loading="lazy">
+            </picture>
+          <span class="tag">Ferne</span>
+          <span class="pill">Reservieren</span>
+        </a>
+      </div>
+      <button class="menu-watch" type="button" data-open="film" data-close>
+                <picture>
+              <source media="(max-width: 800px)" type="image/webp" srcset="assets/img/hero-thumb-800.webp 800w, assets/img/hero-thumb-1080.webp 1080w" sizes="min(280px, 28vw)">
+              <source media="(min-width: 801px)" type="image/avif" srcset="assets/img/hero-thumb-800.avif 800w, assets/img/hero-thumb-1080.avif 1080w" sizes="min(280px, 28vw)">
+              <source media="(min-width: 801px)" type="image/webp" srcset="assets/img/hero-thumb-800.webp 800w, assets/img/hero-thumb-1080.webp 1080w" sizes="min(280px, 28vw)">
+              <img src="assets/img/hero-thumb-1080.jpg" srcset="assets/img/hero-thumb-800.jpg 800w, assets/img/hero-thumb-1080.jpg 1080w, assets/img/hero-thumb.jpg 1920w" sizes="min(280px, 28vw)" width="1920" height="1080" alt="" decoding="async">
+            </picture>
+        <span class="ring"><span>Film ansehen</span></span>
+      </button>
+      <p class="menu-copy">© 2026</p>
+    </div>
+  </dialog>
+
+  <dialog id="reserve" aria-labelledby="reserve-title">
+    <form class="sheet" id="reserve-form" novalidate>
+      <h2 id="reserve-title">Die Ferne vormerken</h2>
+      <p>Eine Studie, kein Shop. Es wird nichts abgebucht, nichts verschickt, nichts verbindlich reserviert. Wenn ihr trotzdem auf der Liste stehen wollt:</p>
+      <div class="form-row">
+        <label for="r-name">Name</label>
+        <input id="r-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="form-row">
+        <label for="r-email">E-Mail</label>
+        <input id="r-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="form-row">
+        <label for="r-phone">Telefon <span style="color:var(--muted)">(optional)</span></label>
+        <input id="r-phone" name="tel" type="tel" autocomplete="tel">
+      </div>
+      <div class="form-actions">
+        <button class="pill" type="submit" style="background:var(--ink);color:#fff">Auf die Liste</button>
+        <button class="pill" type="button" data-close>Schließen</button>
+      </div>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <p class="form-note">Demoformular. Es geht nichts ins Netz.</p>
+    </form>
+  </dialog>
+
+  <dialog id="about" aria-labelledby="about-title">
+    <div class="sheet">
+      <h2 id="about-title">Über Lichtung</h2>
+      <p>Lichtung ist erfunden. Die Marke, das Modell Ferne, die Anschrift in Brandenburg – alles Teil einer Designstudie, gebaut nach der Choreografie einer preisgekrönten Launch-Seite, mit eigenen Bildern und eigenen Sätzen.</p>
+      <p>Die Idee bleibt: Ein Reiseanhänger braucht keinen eigenen Motor und keinen Generator. Strom liegt im Boden, Ruhe im Inneren. Wer raus will, soll nicht erst laut werden.</p>
+      <button class="pill" type="button" data-close>Schließen</button>
+    </div>
+  </dialog>
+
+  <dialog id="legal" aria-labelledby="legal-title">
+    <div class="sheet">
+      <h2 id="legal-title">Hinweise</h2>
+      <p>Diese Website ist eine nicht-kommerzielle Designstudie. Es gibt kein echtes Unternehmen Lichtung, keine Produktion und keinen Verkauf. Es werden keine personenbezogenen Daten an einen Server gesendet. Formulare bleiben in eurem Browser.</p>
+      <p>Bilder sind eigens erzeugt. Schriften: Satoshi (Fontshare, zum Selbsthosten) und IBM Plex Mono (OFL).</p>
+      <button class="pill" type="button" data-close>Schließen</button>
+    </div>
+  </dialog>
+
+  <dialog id="film" aria-label="Film">
+    <div class="video-frame">
+      <button class="video-close" type="button" data-close aria-label="Film schließen">×</button>
+      <video id="hero-video" muted loop playsinline webkit-playsinline preload="none" poster="assets/img/hero-thumb-800.jpg" controls>
+        <source src="assets/video/ferne-loop.mp4" type="video/mp4">
+      </video>
+    </div>
+  </dialog>
+
+  <dialog id="article" aria-labelledby="article-title">
+    <article class="sheet">
+      <time class="eyebrow" id="article-date"></time>
+      <h2 id="article-title"></h2>
+      <div id="article-body"></div>
+      <button class="pill" type="button" data-close>Schließen</button>
+    </article>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
